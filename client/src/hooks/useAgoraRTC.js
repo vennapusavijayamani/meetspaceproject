@@ -251,7 +251,7 @@ export function useAgoraRTC({
       // 4. Connect Socket.IO for presence, chat, file sharing, waiting room & host controls
       const token =
         localStorage.getItem('meetspace_token') || sessionStorage.getItem('meetspace_guest_token');
-      const socket = io('/', {
+      const socket = io(import.meta.env.VITE_API_URL, {
         auth: { token },
         transports: ['websocket', 'polling'],
       });
