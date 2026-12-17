@@ -1,0 +1,29 @@
+{
+  "name": "meetspace-server",
+  "version": "1.0.0",
+  "description": "MeetSpace Backend Server (Express, MongoDB, Socket.IO)",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js",
+    "test": "node --test tests/api.test.js"
+  },
+  "dependencies": {
+    "agora-token": "^2.0.7",
+    "bcryptjs": "^2.4.3",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.1",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.8.0",
+    "multer": "^2.5.0",
+    "nodemailer": "^10.6.7",
+    "socket.io": "^4.8.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.7",
+    "socket.io-client": "^4.8.1",
+    "supertest": "^7.0.0"
+  }
+}
