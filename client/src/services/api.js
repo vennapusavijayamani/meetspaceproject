@@ -1,10 +1,9 @@
 import axios from 'axios';
 
 const api = axios.create({
-  baseURL: '/api',
+  baseURL: `${import.meta.env.VITE_API_URL}/api`,
   withCredentials: true,
 });
-
 api.interceptors.request.use((config) => {
   const userToken = localStorage.getItem('meetspace_token');
   const guestToken = sessionStorage.getItem('meetspace_guest_token');
