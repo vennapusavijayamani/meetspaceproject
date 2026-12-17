@@ -1,8 +1,11 @@
+@"
 node_modules/
-client/node_modules/
-server/node_modules/
+**/node_modules/
 .env
 .env.*
 !.env.example
 dist/
-build/
+"@ | Set-Content -Encoding utf8 .gitignore
+
+git add -A
+git status --short
