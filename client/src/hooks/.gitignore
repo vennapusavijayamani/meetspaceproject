@@ -6,6 +6,3 @@ node_modules/
 !.env.example
 dist/
 "@ | Set-Content -Encoding utf8 .gitignore
-
-git add -A
-git status --short
